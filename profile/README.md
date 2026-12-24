@@ -60,6 +60,7 @@ Peer-reviewed, step-by-step tutorials with open R code. A good place to start if
 
 | Tutorial | Published |
 |---|---|
+| [A Tutorial on Population State-Transition Models in R: Modeling Open Populations by Age and Calendar Year](https://doi.org/10.64898/2026.12.23.26371315), led by [Jane Fan](https://github.com/janefan7) | *medRxiv* 2026 |
 | [A Tutorial on Discrete Event Simulation Models Using a Cost-Effectiveness Analysis Example in R](https://doi.org/10.1177/0272989X261437826), led by [Mauricio López-Méndez](https://github.com/LopezM-Mauricio) | *Medical Decision Making*, 2026 |
 | [A Tutorial on Time-Dependent Cohort State-Transition Models in R using a Cost-Effectiveness Analysis Example](https://doi.org/10.1177/0272989X221121747) | *Medical Decision Making*, 2023 |
 | [An Introductory Tutorial on Cohort State-Transition Models in R using a Cost-Effectiveness Analysis Example](https://doi.org/10.1177/0272989X221103163) | *Medical Decision Making*, 2023 |
